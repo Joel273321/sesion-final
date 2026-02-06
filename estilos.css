@@ -1,0 +1,95 @@
+body {
+    font-family: Arial;
+    margin:0;
+    background-color: rgb(145, 194, 238);
+    }
+    header {
+        background:rgb(0, 0, 0);
+        color:white;
+        padding:20px;
+        text-align: center;
+    }
+    nav {
+        background-color: blue;
+        padding: 10px;
+        text-align:center;
+        gap: 20px;
+    }
+    
+    nav a {
+        color: white;
+        margin: 10px 10px;
+        text-decoration: none;
+    }
+    
+    
+    nav a:hover {
+        text-decoration: underline;
+        background-color:rgb(51, 223, 88);
+    
+    }
+    nav a:visited {
+        color: white;
+    }
+    section {
+        background:rgb(227, 184, 233); 
+        margin: 20px;
+        padding: 20px;
+    }
+button,
+input[type="submit"] { 
+padding: 10px 15px;
+background-color: blue;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: rgb(66, 236, 32);
+} 
+form {
+    background:rgb(227, 184, 233);
+    padding: 20px;
+    margin:20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.tarjetas {
+    background-color: rgb(39, 106, 206);
+    padding: var(--espaciado);
+    border-radius: var(--radio-borde);
+    width: 200px;
+    text-align: center;
+}
+    footer {
+        background: rgb(5, 10, 9);
+        color:white;
+        text-align: center;
+        padding: 15px;
+     }
+     @media (max-width: 800px) {
+    
+        .grid {
+          grid-template-columns: 1fr;
+        }
+         }
+    
+        .caja {
+            background-color: rgb(23, 148, 206);
+            font-size: 50px;
+        }
+        @media (max-width: 500px) {
+        body {
+            background-color:rgb(214, 18, 83);
+        }
+    }
